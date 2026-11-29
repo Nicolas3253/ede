@@ -3,7 +3,7 @@
    (la carta, las fotos y los mensajes se editan en index.html)
    ========================================================== */
 const CONFIG = {
-  name: "criatura como galletas",              // ✏️ Nombre de tu hermana
+  name: "criatura come galletas",              // ✏️ Nombre de tu hermana
   age: 30,                        // ✏️ Edad que cumple
   music: "assets/audio/music.mp3" // ✏️ Música opcional (nunca se reproduce sola)
 };
