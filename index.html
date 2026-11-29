@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¡Feliz cumpleaños!</title>
+<!-- Las fuentes son opcionales: sin internet se usan fuentes de respaldo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+
+<!-- ===== Ilustraciones SVG reutilizables (animalitos kawaii) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="face"><circle cx="40" cy="50" r="3.2" fill="#795D62"/><circle cx="60" cy="50" r="3.2" fill="#795D62"/><circle cx="41" cy="49" r="1" fill="#fff"/><circle cx="61" cy="49" r="1" fill="#fff"/><circle cx="31" cy="60" r="5" fill="#F4AFC5" opacity=".7"/><circle cx="69" cy="60" r="5" fill="#F4AFC5" opacity=".7"/><path d="M46 66q4 4 8 0" fill="none" stroke="#795D62" stroke-width="2" stroke-linecap="round"/></g>
+<g id="bear"><circle cx="24" cy="26" r="13" fill="#D9A58F"/><circle cx="76" cy="26" r="13" fill="#D9A58F"/><circle cx="24" cy="26" r="6" fill="#F4AFC5"/><circle cx="76" cy="26" r="6" fill="#F4AFC5"/><ellipse cx="50" cy="100" rx="27" ry="16" fill="#D9A58F"/><circle cx="50" cy="52" r="32" fill="#D9A58F"/><ellipse cx="50" cy="63" rx="13" ry="10" fill="#FFF1E4"/><use href="#face"/><ellipse cx="50" cy="60" rx="4.5" ry="3" fill="#795D62"/><path d="M50 86l-12-7v14zM50 86l12-7v14z" fill="#F4AFC5"/><circle cx="50" cy="86" r="3.5" fill="#E58AAA"/></g>
+<g id="bunny"><g fill="#FFFCFA" stroke="#F4AFC5" stroke-width="2"><ellipse cx="36" cy="22" rx="9" ry="22"/><ellipse cx="64" cy="22" rx="9" ry="22"/><ellipse cx="50" cy="100" rx="26" ry="16"/><circle cx="50" cy="54" r="31"/></g><ellipse cx="36" cy="24" rx="4" ry="14" fill="#F8C8DC"/><ellipse cx="64" cy="24" rx="4" ry="14" fill="#F8C8DC"/><use href="#face"/><ellipse cx="50" cy="59" rx="3.5" ry="2.5" fill="#E58AAA"/><circle cx="50" cy="90" r="5" fill="#E8DDF8"/></g>
+<g id="kitten"><path d="M20 44l4-30 24 14z" fill="#F7D3B0"/><path d="M80 44l-4-30-24 14z" fill="#F7D3B0"/><path d="M26 36l2-14 11 7zM74 36l-2-14-11 7z" fill="#F4AFC5"/><ellipse cx="50" cy="100" rx="26" ry="16" fill="#F7D3B0"/><circle cx="50" cy="54" r="31" fill="#F7D3B0"/><path d="M50 25v8M42 27l2 7M58 27l-2 7" stroke="#E9B98E" stroke-width="3" stroke-linecap="round"/><use href="#face"/><path d="M12 58h14M13 66l13-3M88 58H74M87 66l-13-3" stroke="#795D62" stroke-width="1.5" stroke-linecap="round"/><path d="M46 57h8l-4 5z" fill="#E58AAA"/><circle cx="50" cy="88" r="4" fill="#F4AFC5"/></g>
+<g id="duck"><path d="M50 22q-9-10-3-16 1 7 7 8z" fill="#FFE08A"/><ellipse cx="50" cy="100" rx="27" ry="16" fill="#FFE08A"/><ellipse cx="24" cy="98" rx="8" ry="11" fill="#FFD66B"/><ellipse cx="76" cy="98" rx="8" ry="11" fill="#FFD66B"/><circle cx="50" cy="52" r="32" fill="#FFE08A"/><use href="#face"/><ellipse cx="50" cy="61" rx="9" ry="5.5" fill="#FFB86B"/><path d="M42 84l8 6 8-6z" fill="#E8DDF8"/></g>
+<g id="puppy"><ellipse cx="19" cy="46" rx="11" ry="21" fill="#C9A58E" transform="rotate(15 19 46)"/><ellipse cx="81" cy="46" rx="11" ry="21" fill="#C9A58E" transform="rotate(-15 81 46)"/><ellipse cx="50" cy="100" rx="26" ry="16" fill="#F4E1CE"/><circle cx="50" cy="52" r="31" fill="#F4E1CE"/><circle cx="66" cy="36" r="11" fill="#E8CDB5"/><use href="#face"/><ellipse cx="50" cy="59" rx="5" ry="3.5" fill="#795D62"/><path d="M47 69q3 10 6 0z" fill="#F4AFC5"/><circle cx="50" cy="88" r="4" fill="#E58AAA"/></g>
+<g id="cake"><ellipse cx="60" cy="90" rx="56" ry="8" fill="#E8DDF8"/><rect x="12" y="56" width="96" height="34" rx="10" fill="#F4AFC5"/><rect x="26" y="34" width="68" height="26" rx="9" fill="#FFFCFA" stroke="#F4AFC5" stroke-width="3"/><path d="M12 66q8 10 16 0t16 0 16 0 16 0 16 0 16 0" fill="none" stroke="#FFFCFA" stroke-width="5" stroke-linecap="round"/><g fill="#E8DDF8"><rect x="42" y="20" width="6" height="14" rx="2"/><rect x="57" y="20" width="6" height="14" rx="2"/><rect x="72" y="20" width="6" height="14" rx="2"/></g><g fill="#FFC857"><ellipse cx="45" cy="15" rx="3" ry="5"/><ellipse cx="60" cy="15" rx="3" ry="5"/><ellipse cx="75" cy="15" rx="3" ry="5"/></g></g>
+<g id="balloon"><ellipse cx="25" cy="30" rx="20" ry="25" fill="currentColor"/><path d="M25 55l-4 6h8z" fill="currentColor"/><path d="M25 61q-8 16 0 30" stroke="#795D62" fill="none" opacity=".5"/><ellipse cx="17" cy="20" rx="5" ry="8" fill="#fff" opacity=".4"/></g>
+<g id="flower"><g fill="#F4AFC5"><circle cx="25" cy="12" r="9"/><circle cx="38" cy="22" r="9"/><circle cx="33" cy="38" r="9"/><circle cx="17" cy="38" r="9"/><circle cx="12" cy="22" r="9"/></g><circle cx="25" cy="27" r="7" fill="#FFE08A"/></g>
+</defs></svg>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ===== SECCIÓN 1: Bienvenida ===== -->
+<section id="welcome" class="welcome">
+  <div class="float-layer" aria-hidden="true"></div>
+  <div class="scene">
+    <svg class="pet" viewBox="0 0 100 112" role="img" aria-label="Osito de peluche"><use href="#bear"/></svg>
+    <div class="sign">¡30 añitos!</div>
+  </div>
+  <h1 class="script">¡Hoy es un día muy especial!</h1>
+  <p>Alguien increíble redonda está de cumpleaños...</p>
+  <button id="openBtn" class="btn">Abrir la sorpresa 💗</button>
+</section>
+
+<button id="musicBtn" class="music" aria-pressed="false">♪ Música</button>
+<audio id="bgm" src="assets/audio/music.mp3" loop preload="none"></audio>
+
+<main id="main" hidden>
+
+<!-- ===== SECCIÓN 2: Hero ===== -->
+<section class="hero reveal">
+  <h2 class="script">¡Feliz cumpleaños, <span data-name></span>!</h2>
+  <p class="lead">Hoy celebramos tus <b data-age></b> años, y qué bonito es celebrarte.</p>
+  <div class="stage" aria-hidden="true">
+    <svg class="balloon" style="color:#F4AFC5" viewBox="0 0 50 95"><use href="#balloon"/></svg>
+    <svg class="flw" viewBox="0 0 50 50"><use href="#flower"/></svg>
+    <svg class="pet" viewBox="0 0 100 112"><use href="#bear"/></svg>
+    <svg class="cakeS" viewBox="0 0 120 100"><use href="#cake"/></svg>
+    <svg class="flw" viewBox="0 0 50 50"><use href="#flower"/></svg>
+    <svg class="balloon" style="color:#C9B6EE;animation-delay:-2s" viewBox="0 0 50 95"><use href="#balloon"/></svg>
+  </div>
+  <!-- ✏️ EDITA: mensaje corto de introducción -->
+  <p class="lead">Haz scroll,  toca las tarjetas y pide un deseo.</p>
+</section>
+
+<!-- ===== SECCIÓN 3: Carta ===== -->
+<section class="reveal">
+  <h2 class="script">Unas palabritas para ti 💌</h2>
+  <article class="letter">
+    <!-- ✏️ EDITA: escribe aquí tu mensaje (un <p> por párrafo) -->
+    <p>Querida <span data-name></span>:</p>
+    <p>Hoy cumples <span data-age></span> años y quería decirte lo agradecida que estoy de tenerte en mi vida. Gracias por tu cariño, por tu risa y por estar siempre ahí.</p>
+    <p>Te deseo mucha salud, mucha felicidad, viajes y experiencias que te llenen el corazón, y que cada sueño que tengas se vaya haciendo realidad.</p>
+    <p>Gracias por ser como eres. Que este nuevo año te llene de cosas lindas.</p>
+    <p class="sig">Con poco cariño, <!-- ✏️ EDITA: tu nombre --> de mi parte 😝</p>
+  </article>
+</section>
+
+<!-- ===== SECCIÓN 4: Recuerdos ===== -->
+
+
+<!-- ===== SECCIÓN 5: Pequeñas sorpresas ===== -->
+<section class="reveal">
+  <h2 class="script">Pequeñas razones por las que eres especial 💗</h2>
+  <div class="cards">
+    <!-- ✏️ EDITA: el texto de la clase "back" es el mensaje que se revela -->
+    <button class="flip" aria-pressed="false"><span class="face front"><svg class="pet" viewBox="0 0 100 112"><use href="#bear"/></svg>Toca para abrir</span><span class="face back">Tu alegría ilumina los días.</span></button>
+    <button class="flip" aria-pressed="false"><span class="face front"><svg class="pet" viewBox="0 0 100 112"><use href="#bunny"/></svg>Toca para abrir</span><span class="face back">Tu forma de ser hace todo más bonito.</span></button>
+    <button class="flip" aria-pressed="false"><span class="face front"><svg class="pet" viewBox="0 0 100 112"><use href="#kitten"/></svg>Toca para abrir</span><span class="face back">Mereces todas las cosas lindas del mundo.</span></button>
+    <button class="flip" aria-pressed="false"><span class="face front"><svg class="pet" viewBox="0 0 100 112"><use href="#puppy"/></svg>Toca para abrir</span><span class="face back">Nunca dejes de perseguir tus sueños.</span></button>
+  </div>
+</section>
+
+<!-- ===== SECCIÓN 6: Pastel ===== -->
+<section class="reveal">
+  <h2 class="script">¡Es hora de pedir un deseo!</h2>
+  <div class="cake" aria-label="Pastel con 30 velitas">
+    <div class="candles" id="candles"></div>
+    <div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div>
+  </div>
+  <button id="blowBtn" class="btn">Apagar las velitas</button>
+  <p id="wish" class="wish" hidden>¡Que todos tus deseos se hagan realidad! ✨</p>
+</section>
+
+<!-- ===== SECCIÓN 7: Final ===== -->
+<section class="final reveal">
+  <div class="float-layer" aria-hidden="true"></div>
+  <div class="row" aria-hidden="true">
+    <svg class="pet" viewBox="0 0 100 112"><use href="#bear"/></svg><svg class="pet" viewBox="0 0 100 112"><use href="#bunny"/></svg><svg class="pet" viewBox="0 0 100 112"><use href="#duck"/></svg><svg class="pet" viewBox="0 0 100 112"><use href="#kitten"/></svg><svg class="pet" viewBox="0 0 100 112"><use href="#puppy"/></svg>
+  </div>
+  <!-- ✏️ EDITA: mensaje final -->
+  <p class="script big">Que esta nueva vuelta al sol esté llena de momentos inolvidables, sueños cumplidos, muchas sonrisas y todo el amor que mereces. ¡Te quiero muchísimo! 💗</p>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
